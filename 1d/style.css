@@ -28,6 +28,7 @@ body {
 	display: flex;
 	flex-wrap: nowrap;
 	gap: var(--column-gap);
+	flex-direction: row-reverse;
     
 }
 
@@ -41,45 +42,9 @@ body {
     border-radius: 10px;
 }
 
-a {
-    color: #ffffff;
-    text-decoration: none;
-    transition: 0.3s;
-}
-a:hover {
-    color: #4d4d4d;
-}
 
-.flex-grow {
-    flex-grow: 1;
-}
-
-.col-header-main {
+.col-header {
     display: flex;
-	flex-grow: 0;
-	flex-basis: 50%;
-    justify-content: center;
-}
-
-.col-header-sidebar {
-	flex-grow: 0;
-	flex-basis: 25%;
-}
-
-.col-main-sidebar {
-    flex-grow: 0;
-    flex-basis: 25%;
-	align-items: flex-start;
-}
-
-.col-main-content {
-    flex-grow: 0;
-    flex-basis: 75%;
-	align-items: flex-start;
-}
-
-.col-footer {
-    display: flex;
-    flex-basis: 25%;
+    flex-basis: 16.6667%;
     justify-content: center;
 }
