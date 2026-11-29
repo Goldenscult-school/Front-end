@@ -1,0 +1,56 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e9e9e9;
+}
+.sectie {
+    padding: 40px 0;
+}
+
+
+.background {
+    background-color: #f1efef;
+}
+
+.sectie-grijs {
+    background-color: #bdbdbd;
+}
+
+
+.wit {
+    background-color: white;
+    padding: 10px;
+    border-radius: 7px;
+    height: 100%;
+}
+
+
+.table {
+    font-size: 13px;
+}
+
+.table th {
+    font-weight: bold;
+}
+.image {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+
+@media (max-width: 767px) {
+    section {
+        padding: 25px 0;
+    }
+}
