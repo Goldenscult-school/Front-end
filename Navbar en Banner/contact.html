@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="nav sticky">
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <ul class="account">
+            <li><a href="#">Login</a></li>
+            <li class="divider">|</li>
+            <li><a href="#">Register</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <img src="images/cyberpunk_home_page.jpg" alt="Cyberpunk stad bij nacht" />
+
+        <div class="hero-card absolute card-center-left">
+            <h1>Contact page</h1>
+            <p>Banner content should be right center</p>
+            <a class="button" href="#contact">Read more</a>
+        </div>
+    </header>
+
+    <main class="contact" id="contact">
+        <div class="contact-info">
+            <h2>Contact</h2>
+            <p>
+                Heb je een vraag over een project of wil je samenwerken? Stuur een bericht en we nemen zo snel
+                mogelijk contact met je op.
+            </p>
+            <p>
+                E-mail: hello@bubbles.nl<br />
+                Telefoon: +31 6 1234 5678<br />
+                Locatie: Utrecht
+            </p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+            <label for="name">Naam</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="subject">Onderwerp</label>
+            <input type="text" id="subject" name="subject" />
+
+            <label for="message">Bericht</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="button" type="submit">Verstuur</button>
+        </form>
+    </main>
+</body>
+
+</html>
